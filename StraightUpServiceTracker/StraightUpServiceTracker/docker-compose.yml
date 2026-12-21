@@ -1,0 +1,17 @@
+services:
+  server:
+    build: ./server
+    container_name: straightup-server
+    restart: unless-stopped
+    env_file:
+      - ./server/.env
+    ports:
+      - "3003:3003"
+  client:
+    build: ./client
+    container_name: straightup-client
+    restart: unless-stopped
+    depends_on:
+      - server
+    ports:
+      - "8080:80"

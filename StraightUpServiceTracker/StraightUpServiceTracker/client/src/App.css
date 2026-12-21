@@ -1,0 +1,637 @@
+:root {
+  --ink: #15202B;
+  --muted: #4B5A68;
+  --line: #D5DCE3;
+  --ground: #F3F5F7;
+  --accent: #C2410C;
+  --white: #FFFFFF;
+  --font: 'Barlow', 'Segoe UI', sans-serif;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--ground);
+  color: var(--ink);
+}
+
+/* Header (navbar) */
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 10px 40px;
+  min-height: 64px;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.header-nav {
+  display: flex;
+  gap: 24px;
+  flex: 1;
+}
+
+.nav-text {
+  color: var(--white);
+  text-decoration: none;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-text:hover {
+  color: var(--white);
+}
+
+.nav-text.active {
+  font-weight: 600;
+  border-bottom: 2px solid var(--white);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--white);
+  border-radius: 8px;
+  padding: 8px 14px;
+  width: 260px;
+}
+
+.search-icon {
+  color: var(--muted);
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-family: var(--font);
+}
+
+.logout-btn {
+  border: none;
+  background: none;
+  color: var(--white);
+  font-family: var(--font);
+}
+
+/* Login and Sign up pages */
+.login-page,
+.registration-page {
+  min-height: 100vh;
+  background: var(--ground);
+}
+
+.brand-block {
+  text-align: center;
+  margin-top: 48px;
+  margin-bottom: 24px;
+}
+
+.brand-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+  color: var(--ink);
+}
+
+.brand-tagline {
+  color: var(--muted);
+  margin: 6px 0 0;
+}
+
+.login-box,
+.registration-box {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.form-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: var(--ink);
+}
+
+.login-box label,
+.registration-box label {
+  font-weight: 600;
+}
+
+.form-control {
+  border: 1px solid #A9B6C2;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-family: var(--font);
+}
+
+.field-error {
+  color: #B91C1C;
+  font-size: 14px;
+  margin: 4px 0 0;
+}
+
+.form-check-label {
+  font-weight: 400 !important;
+}
+
+.switch-text {
+  color: var(--muted);
+}
+
+.switch-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Buttons */
+.btn.btn-main,
+.btn.btn-main:hover,
+.btn.btn-main:focus,
+.btn.btn-main:active,
+.btn.btn-main:disabled {
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  color: var(--white);
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 8px;
+}
+
+.btn.btn-outline-main,
+.btn.btn-outline-main:hover,
+.btn.btn-outline-main:focus,
+.btn.btn-outline-main:active {
+  background: var(--white);
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Home (Garage) page */
+.app-shell {
+  min-height: 100vh;
+  background: var(--ground);
+}
+
+.dashboard-body {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.page-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.page-sub {
+  color: var(--muted);
+  margin: 4px 0 0;
+}
+
+.card-box {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.vehicle-photo {
+  height: 120px;
+  border-radius: 8px;
+  background: #E4E9EE;
+  color: var(--muted);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.vehicle-name {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.vehicle-plate {
+  color: var(--muted);
+  margin: 4px 0 8px;
+}
+
+.vehicle-next {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+
+.add-vehicle-box {
+  height: 200px;
+  border: 2px dashed #A9B6C2;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.card-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.reminder-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.reminder-service {
+  font-weight: 600;
+}
+
+.reminder-detail {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Status badges */
+.status-badge {
+  display: inline-block;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-badge.due {
+  color: #B45309;
+}
+
+.status-badge.ok {
+  color: #166534;
+}
+
+.status-badge.overdue {
+  color: #B91C1C;
+}
+
+/* Small screens */
+@media (max-width: 991px) {
+  .app-header {
+    flex-wrap: wrap;
+    padding: 10px 16px;
+  }
+  .search-box {
+    width: 200px;
+  }
+}
+
+/* ---------- Shared page pieces ---------- */
+.page-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--muted);
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+.back-link:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.vehicle-img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.add-vehicle-box {
+  width: 100%;
+  background: transparent;
+  font-family: var(--font);
+}
+
+.add-vehicle-box:hover {
+  border-color: var(--muted);
+  color: var(--ink);
+}
+
+/* ---------- Forms (Add vehicle, Log service) ---------- */
+.form-card {
+  padding: 28px;
+}
+
+.field-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-select {
+  border: 1px solid #A9B6C2;
+  border-radius: 6px;
+  padding: 10px 36px 10px 12px;
+  font-family: var(--font);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.15);
+}
+
+.radio-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+}
+
+.radio-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.radio-option .form-check-input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  border-color: #A9B6C2;
+  cursor: pointer;
+}
+
+.form-check-input:checked {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.form-check-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.15);
+}
+
+.remind-box {
+  background: var(--ground);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.remind-date {
+  max-width: 240px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+/* ---------- Vehicle history ---------- */
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filter-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.filter-label .form-select {
+  width: auto;
+  min-width: 140px;
+  color: var(--ink);
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history-table th {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+  padding: 10px 0;
+  border-bottom: 2px solid var(--line);
+  white-space: nowrap;
+}
+
+.history-table td {
+  padding: 14px 16px 14px 0;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.history-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ---------- Workshops ---------- */
+.toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+}
+
+.location-text {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.map-area {
+  min-height: 480px;
+  height: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #E4E9EE;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.workshop-name {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.muted-link {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* ---------- About ---------- */
+.about-card {
+  padding: 24px;
+}
+
+.about-list {
+  padding-left: 18px;
+  margin: 0;
+  color: var(--muted);
+}
+
+.about-list li {
+  margin-bottom: 8px;
+}
+
+/* ---------- Admin ---------- */
+.stat-label {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.admin-table td {
+  white-space: normal;
+}
+
+.btn.btn-outline-main.btn-small {
+  padding: 4px 12px;
+  font-size: 14px;
+}
+
+.status-badge.off {
+  color: var(--muted);
+}
+
+.role-tag {
+  margin-left: 8px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  background: var(--ink);
+  color: var(--white);
+  vertical-align: middle;
+}
+
+.interval-inputs {
+  display: flex;
+  gap: 8px;
+}
+
+@media (max-width: 575px) {
+  .page-title {
+    font-size: 30px;
+  }
+  .header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .search-box {
+    flex: 1;
+  }
+  .header-nav {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}
+
+/* Profile icon in the header */
+.profile-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-avatar.active {
+  border-color: var(--white);
+}
+
+/* Success message after login and sign up */
+.notice-area {
+  position: fixed;
+  top: 80px;
+  left: 16px;
+  right: 16px;
+  z-index: 1080;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.notice {
+  background: #166534;
+  color: var(--white);
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(21, 32, 43, 0.25);
+}
+
+/* Fade between screens */
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none;
+  }
+}
